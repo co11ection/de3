@@ -126,3 +126,133 @@ lst3.insert(0, 'region')
 print(lst3)
 lst3.remove('orders')
 print(lst3)
+
+
+# ================= Словари ==============
+# Хешмап
+'''
+Словарь - коллекция ключей и значений
+Литералы dict {key: value}, {}
+key - ключами могут быть только неизменяемые типы данных
+value - без разницы какие типы данных
+Свойства:
+1) изменяемый
+2) неиндексируемый
+3) лже упорядоченный(упорядоченный)
+4) итерируемый
+'''
+user_info = {
+    "id": 101,
+    "name": "Айбек",
+    "city": "Бишкек",
+    "is_active": True,
+}
+
+print(user_info)
+print(user_info['id'])
+print(user_info['name'])
+# print(user_info[None])
+# print(user_info['last_name'])
+print(len(user_info))
+
+print(user_info.get("last_name"))
+print(user_info.get("last_name", 'Такого ключа нету'))
+
+user_info['city'] = 'Naryn'
+print(user_info)
+user_info["last_name"] = 'Asanbekov'
+print(user_info)
+user_info.update({'age': 25, "city": "Bishkek"}) # добавлять\изменять
+print(user_info)
+
+print(user_info.values()) # список значений
+print(user_info.keys()) # список ключей
+print(user_info.items()) # список из кортежей парами (ключ, значение)
+
+print(sorted(user_info))
+
+
+response = {
+    'status': 200,
+    "count": 2,
+    "data": [
+        {
+            "id": 1,
+            "name": "Asan",
+            "address": {
+                'city': 'Bishkek',
+                'street': 'Manas',
+                'home': 104
+            }
+        },
+        {
+            "id": 2,
+            "name": 'Aktan',
+            "address": {
+                'city': 'Narun',
+                'street': 'Atbashy',
+                'home': 105
+            }
+        }
+    ]
+}
+
+print(response['status'])
+print(response['data'][0]['name'])
+print(response['data'][0]['address']['street'])
+
+
+# ============== Множества ============
+""" 
+Колекция данных как и в списке и кортежах
+Свойства:
+1)Изменяемый
+2)Неиндексирумый
+3)Итерируемый
+4)Неупорядоченый
+5) Уникальный
+Литералы {key, key}
+"""
+a = {1, 2, 3, 1, 2, 3, 4, 5}
+print(a)
+empty = set()
+print(empty)
+print(type(empty))
+
+ids = {1001, 1002, 1003, 1001, 1004, 2005}
+ids.add(2003)
+ids.add(1010)
+ids.add(1015)
+ids.add(1014)
+print(ids)
+ids.remove(1002)
+print(ids)
+ids.discard(1035)
+print(ids)
+
+ids1 = {1001, 1002, 1003, 1001, 1004, 2005}
+ids2 = {1001, 1002, 1005, 1013, 1014, 2015}
+# Обьединение
+print(ids1 | ids2)
+print(ids1.union(ids2))
+
+# Пересечение:
+print(ids1 & ids2)
+print(ids1.intersection(ids2))
+
+# Разность
+print(ids1 - ids2)
+print(ids2 - ids1)
+print(ids1.difference(ids2))
+# Симетричная разность
+print(ids1^ids2)
+print(ids1.symmetric_difference(ids2))
+
+
+
+
+# print(ids1 - ids2 | ids2  - ids1)
+
+
+a = [1, 2, 3, 4, 5, 'str']
+print(a.copy())
