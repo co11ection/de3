@@ -151,7 +151,6 @@ orders = [
 #     order["order_id"] = order_id
 
 # print(orders)
-
 order_id = 1
 for order in orders:
     order['order_id'] = order_id
