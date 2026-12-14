@@ -1,0 +1,9 @@
+{
+  "status": "ok",
+  "page": 1,
+  "data": [
+    {"id": 1, "user": {"name": "Aibek", "city": "Bishkek"}, "total": 2500, "items": 2},
+    {"id": 2, "user": {"name": "Aigerim", "city": "Osh"}, "total": 1800, "items": 1},
+    {"id": 3, "user": {"name": "Nurlan", "city": "Bishkek"}, "total": 4200, "items": 3}
+  ]
+}

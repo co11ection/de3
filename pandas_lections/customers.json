@@ -1,0 +1,9 @@
+[
+  {"customer_id": "C01", "name": "Aibek", "age": 28, "email": "aibek@mail.kg", "vip": true},
+  {"customer_id": "C02", "name": "Aigerim", "age": 34, "email": "aigerim@mail.kg", "vip": false},
+  {"customer_id": "C03", "name": "Nurlan", "age": 22, "email": "nurlan@mail.kg", "vip": false},
+  {"customer_id": "C04", "name": "Aidana", "age": 41, "email": "aidana@mail.kg", "vip": true},
+  {"customer_id": "C05", "name": "Timur", "age": 30, "email": null, "vip": false},
+  {"customer_id": "C06", "name": "Bek", "age": 19, "email": "bek@mail.kg", "vip": false},
+  {"customer_id": "C07", "name": "Saltanat", "age": 26, "email": "saltanat@mail.kg", "vip": true}
+]
