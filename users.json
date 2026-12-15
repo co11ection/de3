@@ -1,0 +1,23 @@
+[
+  {
+    "id":1,
+    "total":2500,
+    "items":2,
+    "user.name":"Aibek",
+    "user.city":"Бишкек"
+  },
+  {
+    "id":2,
+    "total":1800,
+    "items":1,
+    "user.name":"Aigerim",
+    "user.city":"Osh"
+  },
+  {
+    "id":3,
+    "total":4200,
+    "items":3,
+    "user.name":"Nurlan",
+    "user.city":"Bishkek"
+  }
+]

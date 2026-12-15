@@ -108,3 +108,81 @@ print(df[df['city'].isin(['Bishkek', 'Osh'])])
 print(df[(df['city'] == 'Bishkek') & (df["price"] < 2000)])
 # ИЛИ -> |
 print(df[(df['city'] == 'Bishkek') | (df["price"] < 2000)])
+
+
+# ---------- Чтение и запись в файлы(CSV/JSON)--------
+orders = pd.read_csv("pandas_lections/orders.csv")
+
+print(orders)
+# Получить order_id, order_date, customer_id, product, price
+print(orders[["order_id", "order_date", "customer_id", "product", "price"]].head())
+
+columns_indx = ["order_id", "order_date", "customer_id", "product", "price"]
+
+print(orders.shape)
+print(orders.dtypes)
+
+
+print(
+    orders[
+    orders['price'].isna()
+    ][columns_indx]
+)
+
+""" 
+Полезные параметры read_scv
+sep -- резделитель --- , : ;
+encoding -- кодировка файла --- utf-8, cp1251(Windows, 1c)
+decimal --- десятичный разделитель --- decimal=',' 888,9
+thousands --- тысячные разделители --- thousands=' '  2 500
+parse_dates --- превращает колонки в даты
+na_values --- что считается пропуском --- na_values = ['нет цены', 'н-д', '-']
+"""
+
+orders_parse_date = pd.read_csv(
+    "pandas_lections/orders.csv",
+    parse_dates=['order_date']
+) 
+print(orders_parse_date.dtypes)
+
+orders_null = pd.read_csv(
+    "pandas_lections/orders.csv",
+    na_values=['нет цены']
+)
+print(
+    orders_null[
+    orders_null['price'].isna()
+    ][columns_indx]
+)
+print(orders_null.dtypes)
+
+orders = pd.read_csv(
+    "pandas_lections/orders.csv",
+    na_values=['нет цены'],
+    parse_dates=["order_date"]
+)
+print(orders.dtypes)
+
+
+# ------- Запись в CSV файл
+orders['revenue'] = orders['price'] * orders['quantity']
+orders.to_csv('pandas_lections/result.csv', index=False)
+
+
+#-------- чтение и запись json -----
+customers = pd.read_json('pandas_lections/customers.json')
+print(customers)
+
+
+import json
+
+with open('pandas_lections/api_response.json', encoding='utf-8') as file:
+    response = json.load(file)
+    
+# print(type(response))
+
+df = pd.json_normalize(response["data"])
+print(df)
+
+
+df.to_json("users.json", orient='records', force_ascii=False, indent=2)

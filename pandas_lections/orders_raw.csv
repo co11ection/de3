@@ -1,0 +1,21 @@
+order_id,order_date,customer,city,category,product,quantity,price,discount,status,payment
+1001,2026-12-01,Aibek,Bishkek,Электроника,Наушники,1,2500,,paid,card
+1002,2026-12-01,Aigerim,Osh,Продукты,Молоко,4,95,,paid,cash
+1003,2026-12-02,Nurlan, bishkek,Одежда,Худи,2,1800,10,cancelled,card
+1004,2026-12-02,Aibek,BISHKEK,Продукты,Сыр,2,450,,paid,qr
+1005,2026-12-03,Aidana,Karakol,Одежда,Кроссовки,1,4200,15,paid,card
+1006,2026-12-03,Timur,Osh,Электроника,Смартфон,1,18900,5,paid,card
+1007,2026-12-04,Aigerim,Osh,Продукты,Хлеб,3,,,paid,cash
+1008,2026-12-04,Bek,,Электроника,Колонка,1,3200,,new,н/д
+1009,2026-12-05,Nurlan,Bishkek,Одежда,Футболка,3,650,,paid,qr
+1010,2026-12-05,Saltanat,Naryn,Продукты,Чай,5,180,,paid,cash
+1011,2026-12-06,Aidana,Karakol,Электроника,Зарядка,2,750,,paid,card
+1012,2026-12-06,Timur,Osh,Одежда,Куртка,1,5600,20,cancelled,card
+1013,2026-12-07,Aibek,Bishkek,Электроника,Мышь,,1200,,paid,card
+1014,2026-12-07,Dinara,Osh ,Продукты,Кофе,2,620,,-,qr
+1015,2026-12-08,Bek,Bishkek,Одежда,Шапка,1,900,,paid,н/д
+1016,2026-12-08,Saltanat,Naryn,Электроника,Планшет,1,24500,10,paid,card
+1017,2026-12-09,Nurlan,,Продукты,Сок,6,150,,paid,cash
+1018,2026-12-09,Dinara,Osh,Одежда,Джинсы,1,,5,paid,card
+1019,2026-12-10,Aigerim,osh,Электроника,Клавиатура,1,2100,,new,qr
+1020,2026-12-10,Aibek,Bishkek,Продукты,Мёд,1,780,,paid,cash
