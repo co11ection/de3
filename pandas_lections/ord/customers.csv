@@ -1,0 +1,9 @@
+customer_id,name,city,segment,signup_date
+C01,Aibek,Bishkek,VIP,2025-03-14
+C02,Aigerim,Osh,regular,2025-07-02
+C03,Nurlan,Bishkek,regular,2025-11-20
+C04,Aidana,Karakol,VIP,2024-12-05
+C05,Timur,Osh,regular,2026-01-18
+C06,Dinara,Bishkek,regular,2026-05-09
+C07,Saltanat,Naryn,VIP,2025-09-30
+C08,Bek,Bishkek,regular,2026-10-11
